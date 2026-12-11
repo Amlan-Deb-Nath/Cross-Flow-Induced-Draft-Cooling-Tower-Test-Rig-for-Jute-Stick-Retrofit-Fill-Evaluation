@@ -1,0 +1,27 @@
+# SolidWorks temporary lock & backup files
+~$*
+*.bak
+
+# Large binary CFD solver & mesh caches (documented in simulation/simulation_notes.md)
+$rpr_data/
+$results_tmp/
+*.fld
+*.cpt
+*.fbd
+*.gdb
+*.geom
+*.ps_data
+*.stdout
+aver_par/
+calculation_status.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/

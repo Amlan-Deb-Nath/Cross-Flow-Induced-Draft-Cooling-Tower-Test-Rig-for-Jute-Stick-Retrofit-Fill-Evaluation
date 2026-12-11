@@ -1,0 +1,62 @@
+Model: SolidWorks_FlowSim_Simplified.SLDASM
+Project name: Dry_air
+Config name: Default
+Project path: E:\Study\ASHRAE\2\1\1.xmlconfig
+Status: Finished
+
+Number of cells:
+    Total cells: 87048
+    Fluid cells: 87048
+    Solid cells: 8860
+    Fluid cells containing solids: 13204
+
+
+Geometry preparation finished: 16:30:07
+Geometry preparation time: 00:00:02
+Solver CPU time: 00:01:16
+Iterations: 151
+Travels: 1.70357
+Physical time: 0.000000e+00 s
+Current time step: 0.000000e+00 s
+Last iteration finished: 16:31:19
+CPU time per last iteration: 00:00:00
+CPU time left: 00:00:02
+Iterations per 1 travel: 89
+
+Goals
+    Name                         | Unit (SI)           | Value           | Progress  | Critetia        | Delta           | Use in convergence
+    GG Average Static Pressure 1 | pressure and stress |       101339.21 |     100.0 |            0.52 |            0.03 | On
+    GG Average Velocity 2        | speed and velocity  |            1.23 |     100.0 |            0.02 |            0.00 | On
+    SG Average Static Pressure 1 | pressure and stress |       101459.53 |     100.0 |           37.63 |            0.07 | On
+    SG Mass Flow Rate 2          | mass flow           |            0.43 |     100.0 |            0.00 |            0.00 | On
+    SG Average Velocity 3        | speed and velocity  |            1.50 |     100.0 |            0.00 |            0.00 | On
+    SG Average Static Pressure 4 | pressure and stress |       101307.21 |     100.0 |            0.00 |            0.00 | On
+    SG Mass Flow Rate 5          | mass flow           |           -0.42 |     100.0 |            0.00 |            0.00 | On
+    SG Average Velocity 6        | speed and velocity  |            3.79 |     100.0 |            0.00 |            0.00 | On
+    SG Average Static Pressure 7 | pressure and stress |       101356.76 |     100.0 |            0.15 |            0.04 | On
+    Equation Goal 1              | pressure and stress |          152.32 |     100.0 |           37.63 |            0.07 | On
+
+Project details
+    Default fluids: Air
+    Analysis type: External
+    Heat conduction in solids: Off
+    Radiation: Off
+    Time dependent: Off
+    Gravitational effects: On
+    Flow type: Laminar and turbulent
+    Cavitation: Off
+    Hign Mach number flow: On
+    Free surface: Off
+    Structural: Off
+    Electromagnetism: Off
+
+System info
+    Product: Flow Simulation 2025  x64 / 6588 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2
+    CAD version: SOLIDWORKS 2025 SP1.2
+    Computer name: DESKTOP-8CVDMP6
+    User name: Amlan Deb Nath
+    Operating system: Windows 11 (or higher) (Version 10.0.26200)
+    Processors: 12th Gen Intel(R) Core(TM) i5-12500H
+    Number of cores: 16
+    Memory: 12411 MB / 24244 MB
+

@@ -1,0 +1,22 @@
+Metric,Run_1_Dry_air,Run_2_Dry_air_simulation_1
+Analysis Type,External (misconfigured),Internal (corrected)
+Geometry Details,Porous fill + porous drift block,Inlet louvers + porous fill + chevron drift + stationary fan
+Total Fluid Cells,87048,2120046
+Solid Cells,8860,174578
+Partial Fluid/Solid Cells,13204,85174
+Iterations,151,257
+Solver CPU Time (s),76,4187
+Inlet Velocity (m/s),1.500,1.500
+Inlet Temperature (K),303.20,298.15
+Inlet Flow Area (m^2),0.24453,0.22198
+Outlet Flow Area (m^2),0.09621,0.08490
+Inlet Mass Flow Rate (kg/s),0.427518,0.394675
+Outlet Mass Flow Rate (kg/s),-0.419609,-0.394675
+Net Mass Imbalance (kg/s),7.908883e-03,1.987608e-08
+SG Inlet Static Pressure (Pa),101459.53,101459.64
+SG After-Fill Static Pressure (Pa),101356.76,101360.61
+SG Outlet Static Pressure (Pa),101307.21,101306.80
+Equation Goal 1 Value (Pa),152.32 (Inlet - Outlet),98.67 (Before Fill - After Fill)
+Computed Fill dP Estimate (Pa),102.77,98.67
+Computed Total dP Inlet-to-Outlet (Pa),152.32,152.85
+Porous Medium Assigned,"Pre-Defined Unidirectional (Porosity 0.5, uncalibrated)","Pre-Defined Unidirectional (Porosity 0.5, uncalibrated)"

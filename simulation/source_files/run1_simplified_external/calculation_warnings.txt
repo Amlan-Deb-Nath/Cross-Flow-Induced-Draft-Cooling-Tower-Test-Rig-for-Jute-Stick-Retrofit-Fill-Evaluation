@@ -1,0 +1,7 @@
+2026-Dec-08 16:31:19
+Computer name:	DESKTOP-8CVDMP6
+Number of cores used in calculation:	16
+Configuration name:	Default
+Project name:	Dry_air
+
+Warnings on last iteration: 

@@ -1,0 +1,2 @@
+Run_ID,Fill_Type,Repeat_No,Water_Flow_L_min,Air_Face_Vel_m_s,Tw_in_C,Tw_out_C,DBT_in_C,WBT_in_C,DBT_out_C,WBT_out_C,Fill_dP_Pa,Fan_Power_W,Makeup_Water_g_min,Energy_Balance_Diff_Pct,Notes
+# Example_01,Jute_Stick_Baseline,1,20.0,1.5,45.0,,30.0,25.5,,,,,,,"Template row — replace with calibrated measurements"

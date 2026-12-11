@@ -1,0 +1,12 @@
+Goal_Name,Unit_SI,Final_Value,Delta,Criteria
+GG Average Static Pressure 1,pressure and stress,101376.600031,0.0408227,0.25762
+GG Mass Flow Rate 2,mass flow,0.000000,1.52605e-07,0.00535821
+GG Average Velocity 3,speed and velocity,2.137124,0.00132824,0.00935671
+SG Average Static Pressure 1,pressure and stress,101459.644702,0.0387816,0.319185
+SG Mass Flow Rate 2,mass flow,0.394675,3.06241e-07,0.000394675
+SG Average Velocity 3,speed and velocity,1.500000,0,1.5e-08
+SG Average Static Pressure 4,pressure and stress,101306.796088,0.000712969,0.0013287
+SG Mass Flow Rate 5,mass flow,-0.394675,3.6395e-07,0.000394675
+SG Average Static Pressure 6,pressure and stress,101459.282195,0.036296,0.253862
+SG Average Static Pressure 7,pressure and stress,101360.609394,0.0401944,0.381154
+Equation Goal 1,pressure and stress,98.672800,0.0091766,0.537734

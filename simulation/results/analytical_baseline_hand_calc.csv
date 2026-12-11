@@ -1,0 +1,5 @@
+Face_Velocity_m_s,Air_Mass_Flow_kg_s,Mean_Stack_Velocity_m_s,Analytical_Fill_dP_Pa
+1.0,0.276,2.49,1.38
+1.5,0.414,3.74,3.1
+2.0,0.552,4.99,5.52
+2.5,0.69,6.24,8.62

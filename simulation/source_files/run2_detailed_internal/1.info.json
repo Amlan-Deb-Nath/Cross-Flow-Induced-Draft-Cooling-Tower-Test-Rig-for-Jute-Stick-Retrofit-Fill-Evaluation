@@ -1,0 +1,177 @@
+{
+    "version": 0,
+    "model_name": "SolidWorks_FlowSim_Simplified.SLDASM",
+    "project_name": "Dry_air_simulation_1",
+    "config_name": "Default",
+    "project_path": "E:\\Study\\ASHRAE\\2\\New\\1\\1.xmlconfig",
+    "finished": true,
+    "mesh": {
+        "cells_total": 2120046,
+        "cells_fluid": 2120046,
+        "cells_solid": 174578,
+        "cells_fluid_containing_solid": 85174
+    },
+    "telemetry": {
+        "prepare_geometry_finished": "16:36:55+0600",
+        "prepare_geometry_total_time": 49,
+        "cpu_time_solver_total": 4187,
+        "iteration": 257,
+        "travel": 1.0002795000684552,
+        "phys_time": 0.0,
+        "time_step": 0.0,
+        "last_iteration_finished": "17:45:18+0600",
+        "cpu_time_per_last_iter": 12,
+        "cpu_time_left": 33253,
+        "iterations_per_travel": 257
+    },
+    "goals": [
+        {
+            "goal": {
+                "name": "GG Average Static Pressure 1",
+                "unit": "pressure and stress",
+                "value": 101376.60003085708,
+                "progress": 100.0,
+                "criteria": 0.25762047385724146,
+                "delta": 0.04082274340908043,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "GG Mass Flow Rate 2",
+                "unit": "mass flow",
+                "value": 1.987608219851389e-08,
+                "progress": 100.0,
+                "criteria": 0.00535821086777375,
+                "delta": 1.5260483086725583e-07,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "GG Average Velocity 3",
+                "unit": "speed and velocity",
+                "value": 2.137124285492564,
+                "progress": 100.0,
+                "criteria": 0.009356712048682046,
+                "delta": 0.001328235149132162,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Average Static Pressure 1",
+                "unit": "pressure and stress",
+                "value": 101459.64470236163,
+                "progress": 100.0,
+                "criteria": 0.3191850076826813,
+                "delta": 0.0387815804569982,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Mass Flow Rate 2",
+                "unit": "mass flow",
+                "value": 0.3946745603832699,
+                "progress": 100.0,
+                "criteria": 0.0003946745603832699,
+                "delta": 3.062413287957533e-07,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Average Velocity 3",
+                "unit": "speed and velocity",
+                "value": 1.5000000000000016,
+                "progress": 100.0,
+                "criteria": 1.5000000000000015e-08,
+                "delta": 0.0,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Average Static Pressure 4",
+                "unit": "pressure and stress",
+                "value": 101306.7960878095,
+                "progress": 100.0,
+                "criteria": 0.0013286990619963035,
+                "delta": 0.000712968670995906,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Mass Flow Rate 5",
+                "unit": "mass flow",
+                "value": -0.39467454050718775,
+                "progress": 100.0,
+                "criteria": 0.00039467454050718775,
+                "delta": 3.639502236252312e-07,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Average Static Pressure 6",
+                "unit": "pressure and stress",
+                "value": 101459.28219465732,
+                "progress": 100.0,
+                "criteria": 0.2538619577497593,
+                "delta": 0.03629603027366102,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG Average Static Pressure 7",
+                "unit": "pressure and stress",
+                "value": 101360.60939428856,
+                "progress": 100.0,
+                "criteria": 0.3811535311884654,
+                "delta": 0.040194406610680744,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "Equation Goal 1",
+                "unit": "pressure and stress",
+                "value": 98.67280036876036,
+                "progress": 100.0,
+                "criteria": 0.5377341911230178,
+                "delta": 0.009176600186037831,
+                "use_in_convergence": true
+            }
+        }
+    ],
+    "settings": {
+        "default_fluids": [
+            "Air"
+        ],
+        "analysis_type": "internal",
+        "heat_conduction_in_solids": false,
+        "radiation": false,
+        "time_dependent": false,
+        "gravity": true,
+        "flow_type": "laminar and turbulent",
+        "cavitation": false,
+        "high_mach_number": true,
+        "free_surface": false,
+        "structural": false,
+        "electromagnetism": false
+    },
+    "system_info": {
+        "product_name": "Flow Simulation 2025  x64 / 6588 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2",
+        "cad_version": "SOLIDWORKS 2025 SP1.2",
+        "computer_name": "DESKTOP-8CVDMP6",
+        "user_name": "Amlan Deb Nath",
+        "os": "Windows 11 (or higher) (Version 10.0.26200)",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+        "number_of_cores": 16,
+        "memory_avail": 14926,
+        "memory_total": 24244
+    }
+}
